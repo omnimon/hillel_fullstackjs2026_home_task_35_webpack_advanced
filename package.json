@@ -1,0 +1,61 @@
+{
+  "name": "djerelo-webpack",
+  "version": "1.0.0",
+  "description": "Static Djerelo layout migrated to Webpack (SCSS, images, fonts, hashing).",
+  "type": "module",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "webpack serve --config webpack.config.cjs --mode development",
+    "build": "webpack --config webpack.config.cjs --mode production",
+    "build:analyze": "cross-env ANALYZE=true webpack --config webpack.config.cjs --mode production",
+    "lint": "eslint src --ext .js,.ts"
+  },
+  "keywords": [
+    "gulp",
+    "scss",
+    "browser-sync",
+    "frontend"
+  ],
+  "author": "Oleksandr Bielik",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@eslint/js": "^10.0.1",
+    "babel-loader": "^10.1.1",
+    "clean-webpack-plugin": "^4.0.0",
+    "cross-env": "^10.1.0",
+    "css-loader": "^6.8.1",
+    "css-minimizer-webpack-plugin": "^8.0.0",
+    "csv-loader": "^3.0.3",
+    "eslint": "^10.5.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-webpack-plugin": "^6.0.0",
+    "globals": "^17.6.0",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.5.1",
+    "less": "^4.6.6",
+    "less-loader": "^13.0.0",
+    "mini-css-extract-plugin": "^2.7.6",
+    "rimraf": "^5.0.0",
+    "sass": "^1.74.1",
+    "sass-loader": "^13.3.2",
+    "style-loader": "^3.3.3",
+    "ts-loader": "^9.6.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.0",
+    "webpack": "^5.88.2",
+    "webpack-bundle-analyzer": "^5.3.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.1",
+    "xml-loader": "^1.2.1"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 0.5%",
+    "not dead"
+  ],
+  "dependencies": {
+    "lodash-es": "^4.18.1"
+  }
+}
